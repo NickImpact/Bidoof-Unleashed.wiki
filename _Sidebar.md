@@ -1,4 +1,6 @@
 ## Contents
+* [**Home**](https://github.com/NickImpact/Bidoof-Unleashed/wiki/)
+
 ### Setup
 * [**Usage**](https://github.com/NickImpact/GTS/wiki/)
 * [**Configuration**](https://github.com/NickImpact/GTS/wiki/Config)
