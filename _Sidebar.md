@@ -1,4 +1,4 @@
-# Contents
+## Contents
 ### Setup
 * [**Usage**](https://github.com/NickImpact/GTS/wiki/)
 * [**Configuration**](https://github.com/NickImpact/GTS/wiki/Config)
