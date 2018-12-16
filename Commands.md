@@ -202,14 +202,63 @@ Adds a new leader to the specified Elite Four.
 ***
 #### ``/bu3 admin givebadge``
 
+**Aliases:** ``givebadge``, ``gb``
+
+**Permission:** bu3.commands.admin.givebadge.base
+
+**Arguments:**
+* ``<player>`` - The player to give a badge to
+* ``<gym>`` - The gym referencing which badge to award
+
+Manually gives a player a badge.
+
 ***
 #### ``/bu3 admin removebadge``
+
+**Permission:** bu3.commands.admin.removebadge.base
+
+**Arguments:**
+* ``<player>`` - The player to give a badge to
+* ``<gym>`` - The gym referencing the badge
+
+Takes a badge away from the player, assuming they have it.
 
 ***
 #### ``/bu3 admin addpoke``
 
+**Aliases:** ``addpoke``, ``aps``, ``addpokemonspec``
+
+**Permission:** bu3.commands.admin.aps.base
+
+**Arguments:**
+* ``<gym>`` - The Gym we are targetting
+* ``<battle type>`` - initial or rematch
+* ``<spec>`` - The pokemon spec, typically exactly how you'd format pokegive or pokespawn
+
+Adds a pokemon spec to the gym's pool of pokemon, translated into Showdown format
+
 ***
 #### ``/bu3 admin addrequirement``
 
+**Permission:** bu3.commands.admin.addrequirement.base
+
+**Arguments:**
+* ``<gym>`` - The Gym we are targetting
+* ``<battle type>`` - initial or rematch
+* ``<requirement>`` - The requirement to add to the gym
+* ``[extras]`` - Any additonal arguments required to add the requirement. 
+
+Adds a requirement to the gym's list of requirements
+
 ***
 #### ``/bu3 admin setuparena``
+
+**Aliases:** ``setuparena``, ``sa``, ``sarena``
+
+**Permission:** bu3.commands.admin.setuparena.base
+
+**Arguments:**
+* ``<gym>`` - The Gym we are targetting
+* ``<area>`` - challenger, leader, or spectator
+
+Sets the location of an arena location based on the command caster's current position.
