@@ -5,17 +5,30 @@
 * Optional arguments are marked with square brackets - e.g. ``[optional]``
 * If you want to include spaces in arguments, such as specifying a name, you must enclose the argument in quotes - e.g. ``"? ??"``
 
-All commands in Bidoof Unleashed will be conducted via the primary alias: ``/bu3``
+All commands in Bidoof Unleashed will be conducted via the primary alias: ``/bu3``. However, one command overrides this. This command is ``/badges``, which is setup as it's own command to ease player access.
 ***
 
 ## Index
 
+* [/badges](#badges)
 * [/bu3](#bu3)
 * [/bu3 help](#bu3-help)
+* [/bu3 gyms](#bu3-gyms)
+* [/bu3 challenge](#bu3-challenge)
+* [/bu3 accept](#bu3-accept)
+* [/bu3 open](#bu3-open)
+* [/bu3 close](#bu3-close)
 * [/bu3 admin addgym](#bu3-admin-addgym)
 * [/bu3 admin editgym](#bu3-admin-editgym)
+* [/bu3 admin addleader](#bu3-admin-addleader)
 * [/bu3 admin deletegym](#bu3-admin-deletegym)
 * [/bu3 admin createe4](#bu3-admin-createe4)
+* [/bu3 admin adde4member](#bu3-admin-adde4member)
+* [/bu3 admin givebadge](#bu3-admin-givebadge)
+* [/bu3 admin removebadge](#bu3-admin-removebadge)
+* [/bu3 admin addpoke](#bu3-admin-addpoke)
+* [/bu3 admin addrequirement](#bu3-admin-addrequirement)
+* [/bu3 admin setuparena](#bu3-admin-setuparena)
 
 ***
 #### ``/bu3``
