@@ -20,9 +20,9 @@ All commands in Bidoof Unleashed will be conducted via the primary alias: ``/bu3
 * [/bu3 close](#bu3-close)
 * [/bu3 admin addgym](#bu3-admin-addgym)
 * [/bu3 admin editgym](#bu3-admin-editgym)
-* [/bu3 admin addleader](#bu3-admin-addleader)
 * [/bu3 admin deletegym](#bu3-admin-deletegym)
 * [/bu3 admin createe4](#bu3-admin-createe4)
+* [/bu3 admin addleader](#bu3-admin-addleader)
 * [/bu3 admin adde4member](#bu3-admin-adde4member)
 * [/bu3 admin givebadge](#bu3-admin-givebadge)
 * [/bu3 admin removebadge](#bu3-admin-removebadge)
@@ -30,6 +30,12 @@ All commands in Bidoof Unleashed will be conducted via the primary alias: ``/bu3
 * [/bu3 admin addrequirement](#bu3-admin-addrequirement)
 * [/bu3 admin setuparena](#bu3-admin-setuparena)
 
+***
+#### ``/badges``
+
+**Permission:** bu3.command.badges.base
+
+Allows a player to view their collection of obtained badges!
 ***
 #### ``/bu3``
 
@@ -43,6 +49,54 @@ Base Bidoof Unleashed command. Specifying this command with no arguments will si
 **Permission:** bu3.command.help.base
 
 Specifying this command with no arguments will simply list out all potential sub commands based on permission level.
+
+***
+#### ``/bu3 gyms``
+
+**Permission:** bu3.command.gyms.base
+
+Opens up a sorted menu by category which details all gyms in the system. Allows people to directly warp to the gym in the event all conditions are met for it.
+
+***
+#### ``/bu3 challenge``
+
+**Permission:** bu3.command.challenge.base
+
+**Arguments:**
+* ``<gym / e4>`` - The Gym or E4 you wish to challenge
+* ``[stage] - A number between 1-4. This option is only necessary when challenging the E4.
+
+Allows a player to challenge a Gym or Elite Four member. Your challenge is placed into the Gym/E4's queue, which can then be accepted by the leader. Make sure you have your team ready for your challenge! Don't worry, your pokemon will be healed before the battle starts.
+
+***
+#### ``/bu3 accept``
+
+**Permission:** bu3.command.accept.base
+
+**Arguments:**
+* ``<gym / e4>`` - The Gym or E4 you wish to accept a challenge for.
+
+If you are a leader of the specified Gym or Elite Four, you may accept a challenge from the queue belonging to such.
+
+***
+#### ``/bu3 open``
+
+**Permission:** bu3.command.open.base
+
+**Arguments:**
+* ``<gym / e4>`` - The Gym or E4 you wish to open.
+
+If you are a leader of the specified Gym or Elite Four, you may open it!
+
+***
+#### ``/bu3 close``
+
+**Permission:** bu3.command.close.base
+
+**Arguments:**
+* ``<gym / e4>`` - The Gym or E4 you wish to close.
+
+If you are a leader of the specified Gym or Elite Four, you may close it!
 
 ***
 #### ``/bu3 admin addgym``
@@ -115,3 +169,13 @@ Deletes a gym from the stored data. If you have ``teams.save-on-delete`` set to 
         * ``cooldown`` - How long players must wait (in minutes) to challenge the gym after a previous attempt.
 
 Specifies the creation of a new Elite Four. Note that you will likely want to configure each stage separately after this creation.
+
+
+***
+#### ``/bu3 admin addleader``
+
+***
+#### ``/bu3 admin adde4member``
+
+***
+#### ``/bu3 admin givebadge``
