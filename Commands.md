@@ -170,12 +170,46 @@ Deletes a gym from the stored data. If you have ``teams.save-on-delete`` set to 
 
 Specifies the creation of a new Elite Four. Note that you will likely want to configure each stage separately after this creation.
 
-
 ***
 #### ``/bu3 admin addleader``
+
+**Aliases:** ``addleader``, ``addgymleader``, ``agl``, ``al``
+
+**Permission:** bu3.commands.admin.addgymleader.base
+
+**Arguments:**
+* ``<gym>`` - The Gym to add the leader to
+* ``<leader>`` - The name of the leader, or "npc" to add an NPC leader at your position
+* ``[world]`` - The world to spawn a NPC leader in (Namely for console use)
+* ``[position]`` - The position to spawn a NPC leader at (Namely for console use)
+
+Adds a new leader to the specified Gym.
 
 ***
 #### ``/bu3 admin adde4member``
 
+**Aliases:** ``ae4m``, ``adde4member``
+
+**Permission:** bu3.commands.admin.ae4m.base
+
+**Arguments:**
+* ``<e4>`` - The Gym to add the leader to
+* ``<stage>`` - The stage of the Elite Four
+* ``<leader>`` - The name of the leader, or "npc" to add an NPC leader at your position
+
+Adds a new leader to the specified Elite Four.
+
 ***
 #### ``/bu3 admin givebadge``
+
+***
+#### ``/bu3 admin removebadge``
+
+***
+#### ``/bu3 admin addpoke``
+
+***
+#### ``/bu3 admin addrequirement``
+
+***
+#### ``/bu3 admin setuparena``
